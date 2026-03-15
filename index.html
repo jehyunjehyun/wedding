@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>모바일 청첩장</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section class="hero">
+    <img src="images/main.jpg" alt="메인 사진" class="hero-image" />
+    <div class="hero-text">
+      <h1>제현 ♥ 채은</h1>
+      <p>2026년 6월 6일 토요일 오후 12시20분</p>
+      <p>세인트 메리엘 2층 세인트홀</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>예식 정보</h2>
+    <p><strong>일시</strong><br />2026년 6월 6일 토요일 오후 12시 20분</p>
+    <p><strong>장소</strong><br />세인트 메리엘 2층 세인트홀</p>
+    <p><strong>주소</strong><br />서울시 강남구 테헤란로 123</p>
+    <a class="link-button" href="https://map.naver.com/" target="_blank">지도 보기</a>
+  </section>
+
+  <section class="section">
+    <h2>갤러리</h2>
+    <div class="gallery">
+      <button class="nav-button" onclick="prevImage()">‹</button>
+      <img id="galleryImage" src="images/gallery1.jpg" alt="갤러리 사진" class="gallery-image" />
+      <button class="nav-button" onclick="nextImage()">›</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>마음 전하실 곳</h2>
+
+    <div class="account-card">
+      <p><strong>신랑측</strong></p>
+      <p id="groomAccount">국민은행 123-456-789012 홍길동</p>
+      <button onclick="copyAccount('groomAccount')">복사하기</button>
+    </div>
+
+    <div class="account-card">
+      <p><strong>신부측</strong></p>
+      <p id="brideAccount">신한은행 987-654-321098 김하나</p>
+      <button onclick="copyAccount('brideAccount')">복사하기</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
